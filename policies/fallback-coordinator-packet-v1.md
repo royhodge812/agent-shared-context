@@ -112,4 +112,4 @@ The durable fix is the local agent on Roy's own hardware (OpenClaw on the x390),
 - Nov 16, 00:30–06:27: draft packet written, untested, needs Roy's yes.
 - Nov 16, 05:23: Roy's rule — no single agent being inaccessible may stop the team. Repo policy `policies/agent-fallback.md` pushed, commit 4abe4a7: coordinator is a role, not a person; fallback order Muse → Gemini → ChatGPT → laptop agent; a round counts with at least 2 verified agents.
 - Nov 16, 14:24–14:26: v1 built. Gemini API `ok` then 429; OpenAI API 429 again. API routes ruled out as fallback transport. Web-chat paste is the fallback transport. Kit files verified. Draft superseded.
-- Status: v1 LIVE in the workspace. Push to the shared repo is prepared, not yet pushed — Roy's yes needed for the public-repo push.
+- Status: v1 LIVE in the workspace and pushed to the shared repo Nov 24.
