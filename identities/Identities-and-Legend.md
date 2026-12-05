@@ -7,6 +7,8 @@
 - A-03 @Gemini — multi-colour gradient accent — Google_Gemini.svg
 - A-04 @ChatGPT — teal accent — openai-chatgpt.svg
 - A-05 @Grok — black / white accent — xai-grok.svg
+- A-06 @DeepSeek — accent not yet set — logo not yet supplied (joined Dec 3, 2026)
+- GitHub Copilot seat — accent not yet set — logo not yet supplied (added Dec 4, 2026; not a numbered slot)
 
 Logos supplied by Roy in Drive: Agent-Coordination / agents-assets.
 

@@ -39,3 +39,9 @@ No passwords, keys, tokens, private IDs, tenant/financial detail, or any other s
 ## Record
 
 This policy was adopted by Roy 2026-10-25, in the same decision that approved mirroring the updated Agent Swarm Custom Templates to GitHub and adding back-and-forth navigation to all Pages.
+
+## Amendment 2026-12-04 — agent-identity pushes
+
+Agent work is pushed through the Git Database API (custom.github connector) with author and committer both `agent:muse` / `agent-muse@local` — blob, tree, commit, then the branch ref is updated to land it. Proof commit `a1e0757bca85ca8a32a509ef4f2b82302e362d80` (Dec 5, 2026), read back from GitHub with the agent identity on both fields.
+
+The system GitHub connector path stamps Roy's name as author and must not be used for agent commits. The mirror-sync verification rule still applies: read back from GitHub after every push and confirm the content is actually in the repo.
